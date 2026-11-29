@@ -1,0 +1,988 @@
+html{
+    box-sizing: border-box;
+}
+*,*::after,*::before{
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: "Open Sans", sans-serif;
+    background-color: #272727;
+    color: #ffffff;
+}
+.container{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 20px 10px;
+}
+html,
+body{
+    height: 100%;
+}
+ul{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.wrapper{
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+button {
+    cursor: pointer;
+   }
+
+/* -----------------------ПОДВАЛ------------------------------- */
+.footer{
+    padding-top: 65px;
+    padding-bottom: 88px;
+    font-size: 24px;
+    max-height: 525px;
+}
+.kontakt{
+    display: flex;
+    justify-content: space-between;
+}
+.text_title_podval{
+    color: #E6E052;
+    font-size: 40px;
+    padding-bottom: 37px;
+}
+.tetxt_opis_podval{
+    line-height: 40px;
+}
+.cotceti{
+    margin-top: 20px;
+}
+/* -----------------ВИДЕО------------------------------ */
+   .video-bg {
+    height: 100vh;
+    max-width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: -30px;
+}
+.video-bg video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+}
+.effects {
+    position: absolute;
+    object-fit: cover;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: rgba(0,0,0,0.4);
+}
+.video-bg__content {
+    z-index: 1;
+}
+.logo{
+    z-index: 1;
+}
+.main{
+    flex-grow: 1;
+}
+
+/* -----------------------МЕНЮ-------------------------------- */
+.header{
+    max-height: 115px;
+}
+.header__inner{
+    padding-top: 41px;
+    padding-bottom: 41px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header__inner_top{
+    padding-top: 21px;
+    padding-bottom: 41px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu__list{ 
+    display: flex;
+    gap: 65px;
+}
+.menu__list-link{ 
+    font-size: 24px;
+}
+.menu__list-link1{ 
+    font-size: 24px;
+    color: #E6E052;
+}
+
+.header_burger-btn{
+    display: none;
+    position: relative;
+    width: 30px;
+    height: 30px;
+    border: none;
+    background-color: rgba(0, 0, 0, 0.00);;
+    z-index: 5;
+}
+.header_burger-btn span{
+    position: absolute;
+    width: 30px;
+    height: 2px;
+    background-color: #E6E052;
+    left: 5px;  
+    transition: transform .5s, opacity .5s,  background-color .5s;
+}
+
+.header_burger-btn span:nth-child(1){
+    transform: translateY(-10px);
+}
+.header_burger-btn  span:nth-child(3){
+    transform: translateY(10px);
+}
+.header.open .header_burger-btn span:nth-child(1){
+    transform: translateY(0) rotate(45deg);
+}
+.header.open .header_burger-btn span:nth-child(2){
+    opacity: 0;
+}
+.header.open .header_burger-btn span:nth-child(3){
+    transform: translateY(0) rotate(-45deg);
+}
+
+.header_burger-btn1{
+    display: none;
+    position: relative;
+    width: 30px;
+    height: 30px;
+    border: none;
+    background-color: rgba(0, 0, 0, 0.00);;
+    z-index: 1000;
+    top: 20px;
+    left: 20px;
+}
+.header_burger-btn1 span{
+    position: absolute;
+    width: 30px;
+    height: 2px;
+    background-color: #E6E052;
+    left: 5px;  
+    transition: transform .5s, opacity .5s,  background-color .5s;
+}
+
+.header_burger-btn1 span:nth-child(1){
+    transform: translateY(-10px);
+}
+.header_burger-btn1  span:nth-child(3){
+    transform: translateY(10px);
+}
+.header.open .header_burger-btn1 span:nth-child(1){
+    transform: translateY(0) rotate(45deg);
+}
+.header.open .header_burger-btn1 span:nth-child(2){
+    opacity: 0;
+}
+.header.open .header_burger-btn1 span:nth-child(3){
+    transform: translateY(0) rotate(-45deg);
+}
+.mob_title_ad{
+   display: none;
+}
+
+/* -----------------------МЕНЮ-------------------------------- */
+.palka{
+    max-width: 100%;
+    height: 2px;
+    background: #fff;
+}
+.palka123{
+    max-width: 100%;
+    height: 2px;
+    background: #fff;
+}
+.palka1{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    height: 2px;
+    background: #fff;
+}
+.palka12{
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+    height: 2px;
+    background: #fff;
+    margin-bottom: 162px;
+}
+/* ---------------------ГЛАВНАЯ ---------------------------------------- */
+.title_site_glav{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 75px;
+    margin-bottom: 161px;
+}
+.time_work_text{
+    font-size: 32px;
+    padding-left: 30px;
+}
+.opisanie_org{
+    font-size: 24px;
+    padding-left: 50px;
+}
+.tetxt_glav1{
+    color: #E6E052;
+}
+.hhfhfhhfhhhf{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 900px;
+}
+.title_opis_glav_prod{
+    color: #E6E052;
+    font-size: 40px;
+    margin-top: 37px;
+    margin-bottom: 26px;
+}
+.opisanie_opis_glav_prod{
+    font-size: 24px;
+    line-height: 40px;
+    margin-bottom: 52px;
+}
+.opisanie_opis_glav_prod b{
+   color: #E6E052;
+}
+/* ----------------------ГАСТРОГОРОД---------------------------------------------- */
+.mesto_eda{
+    margin-bottom: 140px;
+}
+.block_title_eda{
+    display: flex;
+    justify-content: center;
+    margin-top: 62px;
+    margin-bottom: 40px;
+}
+.title_eda_link{
+    font-size: 32px;
+    max-width: 1018px;
+    text-align: center;
+    line-height: 50px;
+}
+.menu_eda{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 52px;
+    padding-bottom: 104px;
+}
+.menu__list2{ 
+    display: flex;
+    gap: 65px;
+}
+.menu__list21{ 
+    display: flex;
+    gap: 65px;
+}
+.menu2__list-link{ 
+    font-size: 32px;
+}
+.menu2__list-link1{ 
+    font-size: 32px;
+    color: #E6E052;
+}
+.mesto_eda_opisan{
+    display: flex;
+    justify-content: center;
+}
+.opisan_mesto_eda{
+   width: 662px;
+}
+.title_opis_mesto_eda{
+    font-size: 40px;
+    color: #E6E052;
+    padding-left: 50px;
+    margin-bottom: 25px;
+}
+.opisan_opis_mesto_eda1{
+    font-size: 32px;
+    color: #E6E052;
+    padding-left: 50px;
+    margin-bottom: 5px;
+}
+.opisan_opis_mesto_eda{
+    font-size: 32px;
+    padding-left: 50px;
+    margin-bottom: 5px;
+}
+.btn_mesto_eda{
+    width: 280px;
+    height: 60px;
+    border-radius: 5px;
+    background: #E6E052;
+    border: none;
+    color: #000;
+    font-size: 24px;
+    font-family: "Open Sans", sans-serif;
+}
+.btn{
+    display: flex;
+    justify-content: end;
+    margin-top: 20px;
+}
+/* --------------------ОСТАНОВИТьСЯ--------------------------------------------- */
+.foto_mect{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 50px;
+    row-gap: 26px;
+}
+.foto_mect1{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    row-gap: 26px;
+}
+.fotomest{
+    margin-top: 65px;
+    margin-bottom: 80px;
+}
+/* ---------------------ОТДЫХ------------------------------ */
+.menu_eda2{
+    padding-bottom: 50px;
+}
+.info_o_meste{
+    display: flex;
+    justify-content: space-between;
+}
+.title_info_mest{
+    font-size: 40px;
+    margin-bottom: 17px;
+}
+.text_inf_mest_op{
+    font-size: 24px;
+    line-height: 35px;
+}
+.btn_text_mesto_info{
+    width: 280px;
+    height: 60px;
+    border-radius: 5px;
+    background: #E6E052;
+    border: none;
+    color: #000;
+    font-size: 24px;
+    font-family: "Open Sans", sans-serif;
+}
+.btn2{
+    margin-top: 25px;
+}
+.info_o_meste{
+    margin-bottom: 65px;
+}
+.ekskesmesta{
+    margin-left: auto;
+    margin-right: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 70px;
+    row-gap: 90px;
+}
+.ekskrs{
+    margin-top: 62px;
+    margin-bottom: 54px;
+}
+.fdcd{
+    display: flex;
+    justify-content: center;
+}
+/* ---------------------ЭКСКУРСИИ---------------------------------------------- */
+.ggdgdg{
+    font-size: 24px;
+    color: #E6E052;
+    margin-top: 38px;
+    margin-bottom: 20px;
+}
+.title_ops_excursion{
+    font-size: 40px;
+    margin-top: 71px;
+    margin-bottom: 25px;
+}
+.text_ops_excursion{
+    font-size: 24px;
+    margin-bottom: 71px;
+    line-height: 35px;
+}
+.img_slider_img{
+    text-align: center;
+}
+.img_slider_img img{
+    max-width: 100%;
+}
+.image_slider .swiper-button-prev::after,
+.image_slider .swiper-button-next::after{
+    color: #fff;
+}
+.foto_mesto_spat1:hover{
+    transform: scale(1.05);
+}
+.foto_mesto_spat1{
+    transition: transform 0.5s;
+}
+
+.foto_mesto_spat:hover{
+    transform: scale(1.04);
+}
+.foto_mesto_spat{
+    transition: transform 0.5s; 
+}
+.foto_mesto2_spat:hover{
+    transform: scale(1.04);
+}
+.foto_mesto2_spat{
+    transition: transform 0.5s; 
+}
+.foto_mesto2_spat{
+    display: none;
+}
+
+/* ------------------------------АДАПТИВ----------------------------------- */
+
+@media (max-width: 1260px){
+    .menu__list{ 
+        gap: 25px;
+    }
+    .time_work_text{
+        font-size: 32px;
+    }
+    .text_opisanie_glav{
+        font-size: 20px;
+    }
+    .foto_mesto_spat{
+        display: none;
+    }
+    .foto_mesto2_spat{
+        display: flex;
+    }
+    .foto_mect1{
+        column-gap: 50px;
+    }
+    .eeeeeee{
+        display: flex;
+        justify-content: center;
+    }
+    
+}
+
+@media (max-width: 1117px){
+    .menu__list-link1{
+        font-size: 20px;
+    }
+    .menu__list-link{
+        font-size: 20px;
+    }
+    .menu__list{ 
+        gap: 15px;
+    }
+    .time_work_text{
+        padding-left: 30px;
+    }
+    .text_title_podval{
+        font-size: 24px;
+    }
+    .tetxt_opis_podval{
+        font-size: 16px;
+        line-height: 30px;
+    }
+    .cartw{
+        width: 443px;
+        height: 254px;
+    }
+    .menu2__list-link1{
+        font-size: 24px;
+    }
+    .menu2__list-link{
+        font-size: 24px;
+    }
+    .info_o_meste{
+        display: block;
+    }
+    .kartinka_mests_od{
+        display: flex;
+        justify-content: center;
+        margin-top: 62px;
+    }
+    .ekskesmesta{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .menu_eda{
+        padding-bottom: 50px;
+    }
+}
+
+@media (max-width: 920px){
+    .menu__list-link1{
+        font-size: 16px;
+    }
+    .menu__list-link{
+        font-size: 16px;
+    }
+    .menu__list{ 
+        gap: 15px;
+    }
+    .time_work_text{
+        padding-left: 30px;
+        font-size: 24px;
+    }
+    .opisanie_org{
+        font-size: 16px;
+        padding-left: 10px;
+    }
+    .title_opis_glav_prod{
+        font-size: 24px;
+    }
+    .opisanie_opis_glav_prod{
+        font-size: 16px;
+        line-height: 30px;
+    }
+    .palka12{
+        display: none;
+    }
+    .title_eda_link{
+        font-size: 24px;
+        line-height: 35px;
+    }
+    .img_mesto_eda{
+        width: 350px;
+        height: 350px;
+    }
+    .title_opis_mesto_eda{
+        font-size: 24px;
+    }
+    .opisan_opis_mesto_eda1{
+        font-size: 20px;
+    }
+    .opisan_opis_mesto_eda{
+        font-size: 20px;
+    }
+    .cartw{
+        width: 343px;
+        height: 204px;
+    }
+    .btn_mesto_eda{
+        width: 240px;
+        height: 50px;
+        border-radius: 5px;
+        font-size: 20px;
+    }
+    .btn{
+        display: flex;
+        justify-content: left;
+        margin-top: 55px;
+        padding-left: 50px;
+    }
+    .title_info_mest{
+        font-size: 32px;
+    }
+    .title_ops_excursion{
+        font-size: 24px;
+    }
+    .text_ops_excursion{
+        font-size: 20px;
+    }
+    .header__inner{
+        padding-top: 20px;
+        padding-bottom: 10px;
+    }
+    .header__inner_top{
+        padding-top: 0px;
+        padding-bottom: 0px;
+    }
+    .title_ops_excursion {
+        margin-top: 20px;
+    }
+
+
+}
+@media (max-width: 770px){
+    .palka123{
+        display: none;
+    }
+    .header__inner{
+        justify-content: space-between;
+    }
+    .header__inner_top{
+        justify-content: space-between;
+    }
+    .header_burger-btn{
+        display: block;
+        z-index: 5;
+    }
+    .header_burger-btn1{
+        display: block;
+        z-index: 5;
+    }
+    .menu{
+        position: absolute;
+        left: -245px;
+        top: 0;
+        width: 245px;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.95);
+        transition: transform .5s;
+        z-index: 3;
+    }
+    .menu__list{
+        display: block;
+        padding-top: 70px;
+        padding-left: 30px;
+    }
+    .menu__list-link{
+        font-size: 16px;
+        display: block;
+        padding-top: 20px;
+    }
+    .menu__list-link1{
+        font-size: 16px;
+        display: block;
+        padding-top: 20px;
+    }
+    .header.open .menu{
+        transform: translateX(100%);
+    }
+    .mob_title_ad{
+        display: block;
+    }
+
+    .title_eda_link{
+        font-size: 20px;
+    }
+    .menu__list2{
+        gap: 30px;
+    }
+    .block_title_eda {
+        margin-top: 30px;
+        margin-bottom: 20px;
+    }
+    .foto_mect{
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 20px;
+    }
+    .foto_mect1{
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 20px;
+    }
+    .fotomest {
+        margin-top: 10px;
+    }
+    .foto_mesto2_spat{
+        width: 450px;
+        height: 450px;
+    }
+    .logo{
+        width: 500px;
+        height: 221.12px;
+    }
+    .title_site_glav{
+        display: block;
+        margin-top: 0px;
+        margin-bottom: 40px;
+    }
+    .time_work_text{
+        margin-bottom: 40px;
+        padding-left: 10px;
+        font-size: 35px;
+    }
+    .text_opisanie_glav{
+        font-size: 24px;
+    }
+    .title_opis_glav_prod{
+       margin-top: 15px;
+       margin-bottom: 15px;
+    }
+    .opisanie_opis_glav_prod{
+        line-height: 30px;
+    }
+}   
+
+@media (max-width: 670px){
+    .menu__list2{
+        gap: 25px;
+    }
+    .menu2__list-link1{
+        font-size: 20px;
+    }
+    .menu2__list-link{
+        font-size: 20px;
+    }
+    .mesto_eda_opisan{
+        display: block;
+    }
+    .img_block_mestoj{
+        text-align: center;
+    }
+    .opisan_mesto_eda{
+        margin-top: 50px;
+    }
+    .btn{
+        justify-content: center;   
+        padding-left: 0px;
+    } 
+    .btn_mesto_eda{
+        width: 170px;
+        height: 40px;
+        font-size:14px;
+    }
+    .kontakt{
+        display: block;
+    }
+    .opisan_mesto_eda{
+        margin-top: 10px;
+        margin-left: auto;
+        margin-right: auto;
+        width: 350px;
+    }
+    .title_opis_mesto_eda{
+       padding-left: 0px;
+    }
+    .opisan_opis_mesto_eda1{
+        padding-left: 0px;
+    }
+    .opisan_opis_mesto_eda{
+        padding-left: 0px;
+    }
+    .cart{
+        text-align: center;
+        margin-top: 20px;
+    }
+    .mesto_eda{
+        margin-bottom: 30px;
+    }
+    .kartinka_mests_odjdj{
+        width: 550px;
+        height: 370px;
+    }
+    .image_slider .swiper-button-prev::after,
+    .image_slider .swiper-button-next::after{
+        display: none;
+    }
+    .ggdgdg{
+        margin-top: 10px;
+    }
+    .btn_back_gg{
+        font-size: 20px;
+    }  
+    .title_ops_excursion {
+        font-size: 20px;
+    }
+    .logo{
+        width: 400px;
+        height: 171.12px;
+    }
+    .time_work_text{
+        margin-bottom: 30px;
+        padding-left: 10px;
+        font-size: 32px;
+    }
+    .text_opisanie_glav{
+        font-size: 20px;
+    }
+}   
+
+@media (max-width: 560px){
+    .title_eda_link{
+        font-size: 16px;
+        line-height: 25px;
+    }
+    .menu__list2{
+        gap: 30px;
+    }
+    .menu2__list-link1{
+        font-size: 18px;
+    }
+    .menu2__list-link{
+        font-size: 18px;
+    }
+    .opisan_opis_mesto_eda1{
+       font-size: 16px;
+    }
+    .opisan_opis_mesto_eda{
+        font-size: 16px;
+    }
+    .cotceti3{
+        width: 40px;
+        height: 40px;
+    }
+    .text_title_podval{
+        font-size: 20px;
+    }
+    .tetxt_opis_podval{
+        font-size: 14px;
+    }
+    .footer {
+        padding-top: 30px;
+    } 
+    .text_title_podval{
+        padding-bottom: 17px;
+    }
+    .menu_eda {
+        padding-top: 20px;
+        padding-bottom: 30px;
+    }
+    .kartinka_mests_odjdj{
+        width: 450px;
+        height: 320px;
+    }
+    .title_info_mest{
+        font-size: 24px;
+    }
+    .text_inf_mest_op{
+        font-size: 16px;
+    }
+    .btn_text_mesto_info{
+        width: 170px;
+        height: 40px;
+        font-size: 16px;
+    }
+    .time_work_text{
+        margin-bottom: 25px;
+        padding-left: 10px;
+        font-size: 26px;
+    }
+    .text_opisanie_glav{
+        font-size: 16px;
+    }
+}  
+
+
+
+
+
+@media (max-width: 530px){
+    .menu2__list-link1{
+        font-size: 16px;
+    }
+    .menu2__list-link{
+        font-size: 16px;
+    }
+    .foto_mesto_spat1{
+        width: 300px;
+        height: 245px;
+    }
+    .text_ops_excursion{
+        font-size: 14px;
+        line-height: 25px;
+    }
+}  
+@media (max-width: 480px){
+    .menu2__list-link1{
+        font-size: 14px;
+    }
+    .menu2__list-link{
+        font-size: 14px;
+    }
+    .foto_mect{
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 20px;
+    }
+    .foto_mect1{
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 20px;
+    }
+    .fotomest {
+        margin-top: 10px;
+    }
+    .foto_mesto2_spat{
+        width: 400px;
+        height: 400px;
+    }
+    .time_work_text{
+        margin-bottom: 20px;
+        padding-left: 0px;
+        font-size: 20px;
+    }
+    .text_opisanie_glav{
+        font-size: 14px;
+    }
+    .opisanie_org{
+        padding-left: 0px;
+    }
+}  
+
+
+
+
+
+@media (max-width: 450px){
+    .menu__list2{
+        gap: 7px;
+    }
+    .menu2__list-link1{
+        font-size: 13px;
+    }
+    .menu2__list-link{
+        font-size: 13px;
+    }
+    .img_mesto_eda{
+        width: 300px;
+        height: 300px;
+    }
+    .opisan_mesto_eda{
+        width: 300px;
+    }
+    .cart{
+        text-align: center;
+    }
+    .cartw{
+        width: 320px;
+        height: 190px;
+    }
+    .text_inf_mest_op{
+        font-size: 14px;
+        line-height: 25px;
+    }
+    .kartinka_mests_odjdj{
+        width: 340px;
+        height: 265px;
+    }
+    .foto_mect{
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 10px;
+    }
+    .foto_mect1{
+        grid-template-columns: repeat(1, 1fr);
+        row-gap: 10px;
+    }
+    .fotomest {
+        margin-top: 10px;
+    }
+    .foto_mesto2_spat{
+        width: 320px;
+        height: 320px;
+    }
+    .btn_back_gg{
+        font-size: 16px;
+    } 
+    .logo{
+        width: 300px;
+        height: 121.12px;
+    }
+    .opisanie_opis_glav_prod{
+        font-size: 14px;
+        line-height: 25px;
+    }
+    .title_opis_glav_prod{
+         font-size: 20px;
+    }
+} 
